@@ -146,6 +146,7 @@ Kling AI official example · [Open the full example](https://beatapi.io/prompts/
 
 ## More galleries
 
+- [Nano Banana 3](https://beatapi.io/nano-banana-3-prompts) · [GitHub](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
 - [MiniMax H3 Image](https://beatapi.io/minimax-h3-image-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-image-prompts)
 - [Seedream 5.5](https://beatapi.io/seedream-5-5-prompts) · [GitHub](https://github.com/BeatAPI/awesome-seedream-5-5-prompts)
 - [GPT Image 2.6](https://beatapi.io/gpt-image-2-6-prompts) · [GitHub](https://github.com/BeatAPI/awesome-gpt-image-2-6-prompts)

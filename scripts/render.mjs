@@ -18,6 +18,7 @@ const categories = {
   photography: ['Photography & character design', '摄影与角色设计'],
 };
 const related = [
+  ['Nano Banana 3', '/nano-banana-3-prompts', 'awesome-nano-banana-3-prompts'],
   ['MiniMax H3 Image', '/minimax-h3-image-prompts', 'awesome-minimax-h3-image-prompts'],
   ['Seedream 5.5', '/seedream-5-5-prompts', 'awesome-seedream-5-5-prompts'],
   ['GPT Image 2.6', '/gpt-image-2-6-prompts', 'awesome-gpt-image-2-6-prompts'],
