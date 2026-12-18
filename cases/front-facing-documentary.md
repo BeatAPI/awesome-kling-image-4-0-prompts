@@ -2,9 +2,11 @@
 
 正面纪实肖像 · 正面からのドキュメンタリーポートレート
 
-[Browse the BeatAPI gallery](https://beatapi.io/kling-image-4-0-prompts) · [All cases](../README.md)
+[Browse the BeatAPI gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [All cases](../README.md)
 
 Kling Image 4.0 · Official example published by Kling AI
+
+<img src="../assets/previews/front-facing-documentary.webp" alt="Front-facing documentary portrait" width="640" />
 
 [Read the original prompt in the Kling AI guide](https://kling.ai/quickstart/kling-image-4-user-guide#:~:text=3%3A4%20vertical%20composition%2C%20a%20straight%2Don)
 

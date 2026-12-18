@@ -2,9 +2,11 @@
 
 双参考复古商品图 · 参照画像2枚を使ったレトロな商品写真
 
-[Browse the BeatAPI gallery](https://beatapi.io/kling-image-4-0-prompts) · [All cases](../README.md)
+[Browse the BeatAPI gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [All cases](../README.md)
 
 Kling Image 4.0 · Official example published by Kling AI
+
+<img src="../assets/previews/retro-product-treatment.webp" alt="Retro product styling from two references" width="640" />
 
 [Read the original prompt in the Kling AI guide](https://kling.ai/quickstart/kling-image-4-user-guide#:~:text=Using%20the%20retro)
 

@@ -2,9 +2,11 @@
 
 同版式角色视图第一组 · 同じ形式のキャラクター三面図・第1組
 
-[Browse the BeatAPI gallery](https://beatapi.io/kling-image-4-0-prompts) · [All cases](../README.md)
+[Browse the BeatAPI gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [All cases](../README.md)
 
 Kling Image 4.0 · Official example published by Kling AI
+
+<img src="../assets/previews/first-character-turnaround-series.webp" alt="Matching character views, set one" width="640" />
 
 [Read the original prompt in the Kling AI guide](https://kling.ai/quickstart/kling-image-4-user-guide#:~:text=character%2C%20generate%20a%20matching%20set%20of%20three%20additional%20characters.%20Character)
 

@@ -1944,23 +1944,6 @@
       }
     },
     {
-      "author": "@SeeAPIcom",
-      "source": "https://x.com/SeeAPIcom/status/2122943822929993933",
-      "title": {
-        "en": "Five-model greenhouse horror comparison",
-        "zh": "五模型温室恐怖场景对比",
-        "ja": "温室のホラーシーンを5モデルで比較"
-      },
-      "promptSource": "https://x.com/SeeAPIcom/status/2122946501773320331",
-      "models": [
-        "Kling Image 4.0",
-        "GPT Image 2.6",
-        "Seedream 5.5",
-        "MiniMax H3 Image",
-        "Nano Banana Pro"
-      ]
-    },
-    {
       "author": "@DavidRunsAds",
       "source": "https://x.com/DavidRunsAds/status/2123043289385550257",
       "title": {
