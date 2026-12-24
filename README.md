@@ -8,7 +8,7 @@
 
 Visual gallery of **4 featured interactive workflows** and **50 official Kling Image 4.0 examples** with crisp local WebP thumbnails, plus 39 creator threads on X (14 with original prompts) and 50 reusable templates.
 
-**[Live Prompt Gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Use Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide)** · **[简体中文](./README.zh-CN.md)**
+**[Live Prompt Gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Use Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[简体中文](./README.zh-CN.md)**
 
 [Featured](#featured-workflows) · [Coordinated image sets](#coordinated-image-sets) · [Ecommerce & website long images](#ecommerce--website-long-images) · [Typography & layout](#typography--layout) · [Reference-guided editing](#reference-guided-editing) · [Photography & character design](#photography--character-design) · [Community X Threads](#community-x-threads) · [Templates](TEMPLATES.md)
 

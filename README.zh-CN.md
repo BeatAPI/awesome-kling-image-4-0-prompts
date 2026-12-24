@@ -8,7 +8,7 @@
 
 收录 **4 条可在线复制完整 Prompt 的精选工作流** 与 **50 条可灵官方全视觉案例**（全部内置本地 WebP 预览图），外加 39 条 X 社区原帖（14 条附作者原词）与 50 条原创模板。
 
-**[在线提示词画廊](https://beatapi.io/zh/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[使用 Kling Image 4.0 API](https://beatapi.io/zh/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide)** · **[English](./README.md)**
+**[在线提示词画廊](https://beatapi.io/zh/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[使用 Kling Image 4.0 API](https://beatapi.io/zh/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[English](./README.md)**
 
 [精选工作流](#精选工作流) · [连续组图](#连续组图) · [电商与网页长图](#电商与网页长图) · [文字排版](#文字排版) · [参考图编辑](#参考图编辑) · [摄影与角色设计](#摄影与角色设计) · [社区原帖](#社区原帖-x) · [原创模板](TEMPLATES.md)
 

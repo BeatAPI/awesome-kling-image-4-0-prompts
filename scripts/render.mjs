@@ -10,7 +10,7 @@ const site = 'https://beatapi.io';
 const gallery = '/kling-image-4-0-prompts';
 const modelRoute = '/kling-4-0-image-api';
 const detail = '/prompts/kling-image-4-0';
-const docsUrl = 'https://docs.beatapi.io/quick-guide';
+const docsUrl = 'https://beatapi.io/docs/quick-guide';
 const official = 'https://kling.ai/quickstart/kling-image-4-user-guide';
 const utm = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts';
 
