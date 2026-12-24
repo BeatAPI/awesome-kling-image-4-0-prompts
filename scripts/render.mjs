@@ -284,7 +284,6 @@ require(readdirSync(join(root, 'cases')).filter((file) => file.endsWith('.md')).
 // Strict external hostname & BeatAPI route allowlist validation
 const allowedHosts = new Set([
   'beatapi.io',
-  'docs.beatapi.io',
   'cdn.beatapi.io',
   'github.com',
   'kling.ai',
