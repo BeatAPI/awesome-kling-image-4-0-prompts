@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts">
+  <a href="https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts">
     <img src="./assets/readme-hero.png" alt="Kling Image 4.0 Prompt Gallery by BeatAPI" width="100%" />
   </a>
 </p>
@@ -8,7 +8,7 @@
 
 Visual gallery of **4 featured interactive workflows** and **50 official Kling Image 4.0 examples** with crisp local WebP thumbnails, plus 39 creator threads on X (14 with original prompts) and 50 reusable templates.
 
-**[Live Prompt Gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Use Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[简体中文](./README.zh-CN.md)**
+**[Live Prompt Gallery](https://beatapi.io/kling-image-4-0-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Use Kling Image 4.0 API](https://beatapi.io/kling-4-0-image-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide)** · **[简体中文](./README.zh-CN.md)**
 
 [Featured](#featured-workflows) · [Coordinated image sets](#coordinated-image-sets) · [Ecommerce & website long images](#ecommerce--website-long-images) · [Typography & layout](#typography--layout) · [Reference-guided editing](#reference-guided-editing) · [Photography & character design](#photography--character-design) · [Community X Threads](#community-x-threads) · [Templates](TEMPLATES.md)
 
@@ -17,29 +17,29 @@ Visual gallery of **4 featured interactive workflows** and **50 official Kling I
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/summer-park-reading.webp" alt="Reading in a summer park" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Reading in a summer park</a></strong><br />
-      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
+      <a href="https://beatapi.io/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/summer-park-reading.webp" alt="Reading in a summer park" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Reading in a summer park</a></strong><br />
+      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI Live Gallery</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/storybook-image-set.webp" alt="Four-frame storybook" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Four-frame storybook</a></strong><br />
-      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
+      <a href="https://beatapi.io/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/storybook-image-set.webp" alt="Four-frame storybook" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Four-frame storybook</a></strong><br />
+      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI Live Gallery</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/reference-style-edit.webp" alt="Reference-driven style transfer" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Reference-driven style transfer</a></strong><br />
-      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
+      <a href="https://beatapi.io/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/reference-style-edit.webp" alt="Reference-driven style transfer" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Reference-driven style transfer</a></strong><br />
+      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI Live Gallery</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/ecommerce-long-form.webp" alt="Ecommerce product detail page" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Ecommerce product detail page</a></strong><br />
-      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
+      <a href="https://beatapi.io/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/ecommerce-long-form.webp" alt="Ecommerce product detail page" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Ecommerce product detail page</a></strong><br />
+      Kling AI · <a href="https://beatapi.io/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">Full prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI Live Gallery</sub>
     </td>
     <td width="33%" valign="top"></td>
@@ -465,11 +465,11 @@ Visual gallery of **4 featured interactive workflows** and **50 official Kling I
 
 ## More BeatAPI Prompt Galleries
 
-- [Nano Banana 3](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
-- [MiniMax H3 Image](https://beatapi.io/minimax-h3-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-image-prompts)
-- [Seedream 5.5](https://beatapi.io/seedream-5-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-seedream-5-5-prompts)
-- [GPT Image 2.6](https://beatapi.io/gpt-image-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-gpt-image-2-6-prompts)
-- [MiniMax H3 Video](https://beatapi.io/minimax-h3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-prompts)
+- [Nano Banana 3](https://beatapi.io/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
+- [MiniMax H3 Image](https://beatapi.io/minimax-h3-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-image-prompts)
+- [Seedream 5.5](https://beatapi.io/seedream-5-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-seedream-5-5-prompts)
+- [GPT Image 2.6](https://beatapi.io/gpt-image-2-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-gpt-image-2-6-prompts)
+- [MiniMax H3 Video](https://beatapi.io/minimax-h3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-prompts)
 
 ## Sources & License
 

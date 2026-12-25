@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://beatapi.io/zh/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts">
+  <a href="https://beatapi.io/zh/kling-image-4-0-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts">
     <img src="./assets/readme-hero.png" alt="Kling Image 4.0 提示词画廊封面" width="100%" />
   </a>
 </p>
@@ -8,7 +8,7 @@
 
 收录 **4 条可在线复制完整 Prompt 的精选工作流** 与 **50 条可灵官方全视觉案例**（全部内置本地 WebP 预览图），外加 39 条 X 社区原帖（14 条附作者原词）与 50 条原创模板。
 
-**[在线提示词画廊](https://beatapi.io/zh/kling-image-4-0-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[使用 Kling Image 4.0 API](https://beatapi.io/zh/kling-4-0-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[English](./README.md)**
+**[在线提示词画廊](https://beatapi.io/zh/kling-image-4-0-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts)** · **[使用 Kling Image 4.0 API](https://beatapi.io/zh/kling-4-0-image-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts)** · **[查看价格](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[English](./README.md)**
 
 [精选工作流](#精选工作流) · [连续组图](#连续组图) · [电商与网页长图](#电商与网页长图) · [文字排版](#文字排版) · [参考图编辑](#参考图编辑) · [摄影与角色设计](#摄影与角色设计) · [社区原帖](#社区原帖-x) · [原创模板](TEMPLATES.md)
 
@@ -17,29 +17,29 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/summer-park-reading.webp" alt="夏日公园读书照" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">夏日公园读书照</a></strong><br />
-      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
+      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/summer-park-reading.webp" alt="夏日公园读书照" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">夏日公园读书照</a></strong><br />
+      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/summer-park-reading?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI 在线画廊</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/storybook-image-set.webp" alt="四帧绘本组图" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">四帧绘本组图</a></strong><br />
-      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
+      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/storybook-image-set.webp" alt="四帧绘本组图" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">四帧绘本组图</a></strong><br />
+      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/storybook-image-set?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI 在线画廊</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/reference-style-edit.webp" alt="双参考图风格迁移" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">双参考图风格迁移</a></strong><br />
-      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
+      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/reference-style-edit.webp" alt="双参考图风格迁移" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">双参考图风格迁移</a></strong><br />
+      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/reference-style-edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI 在线画廊</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/ecommerce-long-form.webp" alt="商品详情长图" width="100%" /></a><br />
-      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">商品详情长图</a></strong><br />
-      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
+      <a href="https://beatapi.io/zh/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts"><img src="./assets/previews/ecommerce-long-form.webp" alt="商品详情长图" width="100%" /></a><br />
+      <strong><a href="https://beatapi.io/zh/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">商品详情长图</a></strong><br />
+      可灵官方 · <a href="https://beatapi.io/zh/prompts/kling-image-4-0/ecommerce-long-form?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-kling-image-4-0-prompts">查看完整 Prompt</a><br />
       <sub>Kling Image 4.0 · BeatAPI 在线画廊</sub>
     </td>
     <td width="33%" valign="top"></td>
@@ -465,11 +465,11 @@
 
 ## 更多 BeatAPI 提示词画廊
 
-- [Nano Banana 3](https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
-- [MiniMax H3 Image](https://beatapi.io/zh/minimax-h3-image-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-image-prompts)
-- [Seedream 5.5](https://beatapi.io/zh/seedream-5-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-seedream-5-5-prompts)
-- [GPT Image 2.6](https://beatapi.io/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-gpt-image-2-6-prompts)
-- [MiniMax H3 Video](https://beatapi.io/zh/minimax-h3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-prompts)
+- [Nano Banana 3](https://beatapi.io/zh/nano-banana-3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-nano-banana-3-prompts)
+- [MiniMax H3 Image](https://beatapi.io/zh/minimax-h3-image-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-image-prompts)
+- [Seedream 5.5](https://beatapi.io/zh/seedream-5-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-seedream-5-5-prompts)
+- [GPT Image 2.6](https://beatapi.io/zh/gpt-image-2-6-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-gpt-image-2-6-prompts)
+- [MiniMax H3 Video](https://beatapi.io/zh/minimax-h3-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts) · [GitHub](https://github.com/BeatAPI/awesome-minimax-h3-prompts)
 
 ## 来源与许可
 

@@ -12,7 +12,7 @@ const modelRoute = '/kling-4-0-image-api';
 const detail = '/prompts/kling-image-4-0';
 const docsUrl = 'https://beatapi.io/docs/quick-guide';
 const official = 'https://kling.ai/quickstart/kling-image-4-user-guide';
-const utm = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-kling-image-4-0-prompts';
+const utm = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-kling-image-4-0-prompts';
 
 const categories = {
   'image-set': ['Coordinated image sets', '连续组图', 'coordinated-image-sets', '连续组图'],
